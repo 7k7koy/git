@@ -1,0 +1,42 @@
+# Unity
+[Dd]ebug/
+[Dd]ebug[Pp]ublic/
+[Rr]elease/
+[Rr]elease[Pp]ublic/
+[Ll]ogs/
+[Ll]astBuildVersion/
+[Bb]in/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ibrary/
+[Ll]ocal[Ll]ow/
+[Uu]ser[Ss]ettings/
+[Tt]emp/
+
+# .NET
+*.csproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.unityproj
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Rider
+.idea/
+*.sln.iml
+
+# VS Code
+.vscode/
